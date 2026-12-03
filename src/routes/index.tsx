@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import {
-  ArrowRight, Bath, CalendarDays, Check, Heart, Instagram, MapPin, Menu, PawPrint, Phone, Scissors, ShieldCheck, Sparkles, Syringe, X,
+  ArrowRight, Bath, CalendarDays, Star, Check, Heart, Instagram, MapPin, Menu, PawPrint, Phone, Scissors, ShieldCheck, Sparkles, Syringe, X,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -50,7 +50,7 @@ function HomePage() {
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
-          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#localizacao" onClick={closeMenu}>Localização</a><a href="#contato" onClick={closeMenu}>Contato</a>
+          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#avaliacoes" onClick={closeMenu}>Avaliações</a><a href="#localizacao" onClick={closeMenu}>Localização</a><a href="#contato" onClick={closeMenu}>Contato</a>
           <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
         </nav>
       </header>
@@ -104,6 +104,31 @@ function HomePage() {
         <div className="about-copy"><span className="eyebrow">Muito prazer, somos o Patas & Focinhos</span><h2>Seu melhor amigo<br/>em boas <em>patas.</em></h2><p>Acreditamos que cuidar de um pet é também cuidar de uma parte da família. Por isso, cada visita é feita com paciência, atenção e muito carinho.</p><div className="benefit-list">{benefits.map(([title, text]) => <div className="benefit" key={title}><span><Check size={16}/></span><div><b>{title}</b><small>{text}</small></div></div>)}</div><a className="button-primary" href="#contato">Venha conhecer <ArrowRight size={18}/></a></div>
       </section>
 
+
+
+      <section className="reviews section-pad" id="avaliacoes">
+        <div className="reviews-heading">
+          <span className="eyebrow"><Star size={16} fill="currentColor"/> A confiança de quem já conhece</span>
+          <h2>Quem ama, <em>recomenda.</em></h2>
+          <p>Veja o que os tutores compartilham sobre a experiência no Patas & Focinhos.</p>
+        </div>
+        <div className="google-rating-card">
+          <div className="google-rating-score">
+            <strong>4,7</strong>
+            <span className="google-stars" aria-label="4,7 de 5 estrelas">★★★★★</span>
+            <small>Nota no Google</small>
+            <small>71 avaliações</small>
+          </div>
+          <div className="review-highlights">
+            <h3>O que os tutores destacam</h3>
+            <div><Heart size={18}/><span><b>Carinho e acolhimento</b><small>Atenção afetuosa e cuidado individual com os pets.</small></span></div>
+            <div><ShieldCheck size={18}/><span><b>Confiança e profissionalismo</b><small>Tutores ressaltam a tranquilidade de deixar seus pets bem cuidados.</small></span></div>
+            <div><PawPrint size={18}/><span><b>Comunicação durante o dia</b><small>Relatos destacam as atualizações sobre alimentação, brincadeiras e comportamento.</small></span></div>
+            <a className="button-primary" href="https://www.google.com/maps/search/?api=1&query=Patas%20e%20Focinhos%20Spa%20Pet&query_place_id=ChIJswDd2dZZzpQRB5F8c5b9C4c" target="_blank" rel="noreferrer">Ler avaliações no Google <ArrowRight size={18}/></a>
+          </div>
+        </div>
+        <p className="reviews-disclaimer">Nota e quantidade de avaliações consultadas na ficha pública do Google. Os destaques acima resumem temas recorrentes dos comentários; consulte o Google para ler as avaliações originais.</p>
+      </section>
 
       <section className="quote-band"><span>“</span><p>Pequenos cuidados, grandes demonstrações de amor.</p><span>♡</span></section>
 
