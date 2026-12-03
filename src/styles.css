@@ -167,3 +167,47 @@
 .contact{padding-top:90px;padding-bottom:90px}.contact-card{background:#e9eee5;border-radius:20px;display:grid;grid-template-columns:1.2fr .8fr;min-height:350px;overflow:hidden}.contact-copy{padding:55px 30px 55px 60px}.contact h2{font-size:43px;margin:17px 0}.contact-copy>p{font-size:12px;max-width:420px;margin-bottom:25px}.button-light{background:#fff;color:#315b48;border-radius:30px;padding:14px 20px;display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700}.contact-art{align-self:end;height:330px;display:flex;align-items:end;justify-content:center}.contact-art img{width:100%;height:100%;object-fit:cover;object-position:center 35%;clip-path:ellipse(75% 80% at 65% 75%)}.pet-footer{max-width:1200px;margin:auto;padding:28px 30px 35px;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-brand .brand-mark{background:#e9eee5}.pet-footer>p{font-size:11px;color:#899087}.copyright{font-size:10px;color:#9ba198}
 @media(max-width:800px){.pet-header{height:72px;padding:0 20px}.mobile-menu{display:block;border:0;background:transparent;color:#315b48}.nav-links{display:none;position:absolute;z-index:5;top:106px;left:0;right:0;background:#fbf8f0;padding:22px;box-shadow:0 15px 20px #00000010;flex-direction:column;gap:22px}.nav-open{display:flex}.hero{grid-template-columns:1fr;padding:55px 24px 65px;gap:35px}.hero-copy{max-width:100%}.hero h1{font-size:55px}.hero-visual{height:380px;margin:0 15px 0 30px}.floating-card{left:-28px}.hero-sticker{right:-20px}.deco-one{display:none}.trust-strip{gap:22px;flex-wrap:wrap;justify-content:flex-start;padding:25px}.trust-strip>div{width:calc(50% - 15px)}.section-pad{padding:75px 23px}.section-heading h2,.about h2{font-size:42px}.service-grid{grid-template-columns:1fr;gap:14px;margin-top:35px}.service-card p{min-height:0}.about{grid-template-columns:1fr;gap:40px}.about-photo{height:340px}.contact-card{grid-template-columns:1fr}.contact-copy{padding:40px 27px 15px}.contact h2{font-size:37px}.contact-art{height:250px}.pet-footer{flex-wrap:wrap;padding:25px;justify-content:center;text-align:center}.pet-footer>p{width:100%;order:3}.copyright{width:100%}.quote-band{gap:12px}.quote-band p{font-size:19px}}
 @media(max-width:420px){.announcement{font-size:9px}.hero h1{font-size:48px}.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.hero-visual{height:320px}.trust-strip>div{width:100%}.section-heading h2,.about h2{font-size:37px}}
+
+
+/* Brand palette inspired by the Patas & Focinhos storefront */
+.pet-site{
+  --pet-green:#1689b7;
+  --pet-dark:#14558c;
+  --pet-cream:#f2fbfd;
+  --pet-coral:#f28b24;
+  --pet-text:#234b63;
+}
+.pet-site .announcement{background:#f28b24;color:#fff}
+.pet-site .announcement span{color:#14558c}
+.pet-site .brand{color:#14558c}
+.pet-site .brand-mark{background:#e2f7fc;color:#1689b7}
+.pet-site .brand strong i{color:#f28b24}
+.pet-site .nav-links>a:not(.nav-cta):hover{color:#f28b24}
+.pet-site .nav-cta,.pet-site .button-primary{background:#1689b7;color:#fff}
+.pet-site .nav-cta:hover,.pet-site .button-primary:hover{background:#14558c}
+.pet-site .eyebrow{color:#e98219}
+.pet-site .hero h1,.pet-site .section-heading h2,.pet-site .about h2,.pet-site .contact h2{color:#14558c}
+.pet-site .hero h1 em,.pet-site .section-heading h2 em,.pet-site .about h2 em,.pet-site .contact h2 em{color:#f28b24}
+.pet-site .text-link{border-color:#f28b24}
+.pet-site .note-paws{background:#e2f7fc;color:#1689b7}
+.pet-site .floating-icon{background:#fff0df;color:#f28b24}
+.pet-site .hero-sticker{background:#e2f7fc;color:#14558c}
+.pet-site .hero-deco{color:#f28b24}
+.pet-site .trust-strip{background:#e5f7fb}
+.pet-site .trust-strip>div{color:#1689b7}
+.pet-site .trust-strip b{color:#14558c}
+.pet-site .trust-strip small{color:#587889}
+.pet-site .service-card{border-color:#d9edf3}
+.pet-site .service-icon{background:#e2f7fc;color:#1689b7}
+.pet-site .service-tag{color:#b65f0c;background:#fff0df}
+.pet-site .service-card h3{color:#14558c}
+.pet-site .service-card>a{color:#e98219}
+.pet-site .about{background:#edf8fa}
+.pet-site .photo-caption{color:#14558c}
+.pet-site .benefit>span{background:#dff3f8;color:#1689b7}
+.pet-site .quote-band{background:#14558c}
+.pet-site .quote-band>span{color:#ffb65c}
+.pet-site .contact-card{background:#e2f7fc}
+.pet-site .button-light{color:#14558c}
+.pet-site .footer-brand .brand-mark{background:#e2f7fc}
+@media(max-width:800px){.pet-site .nav-links{background:#f2fbfd}}
