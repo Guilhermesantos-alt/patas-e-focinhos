@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import {
-  ArrowRight, Bath, CalendarDays, Star, Check, Heart, Instagram, MapPin, Menu, PawPrint, Phone, Scissors, ShieldCheck, Sparkles, Syringe, X,
+  ArrowRight, Bath, BedDouble, CalendarDays, Star, Check, Heart, Instagram, MapPin, Menu, PawPrint, Phone, Scissors, ShieldCheck, ShoppingBag, Sparkles, Syringe, X,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -15,6 +15,7 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
+  { icon: ShoppingBag, name: "Pet Shop", text: "Produtos e itens para o cuidado, o conforto e o dia a dia do seu melhor amigo.", tag: "Tudo para seu pet" },
   { icon: Bath, name: "Banho e Tosa", text: "Higiene e cuidado com a pelagem para seu pet ficar limpinho e confortável.", tag: "Mais pedido" },
   { icon: Sparkles, name: "Hidratação das patinhas", text: "Cuidado especial para manter as patinhas macias e bem cuidadas.", tag: "Carinho extra" },
   { icon: Scissors, name: "Desembolo", text: "Cuidado delicado para remover nós e facilitar a manutenção da pelagem.", tag: "Pelagem em dia" },
@@ -24,8 +25,9 @@ const services = [
   { icon: ShieldCheck, name: "Higiene bucal", text: "Cuidados de higiene para a saúde e o bem-estar bucal do seu pet.", tag: "Higiene" },
   { icon: Sparkles, name: "Limpeza de ouvido", text: "Higienização cuidadosa da região externa dos ouvidos.", tag: "Atenção aos detalhes" },
   { icon: Heart, name: "Cromoterapia", text: "Uma experiência de cuidado complementar durante o momento de spa.", tag: "Spa pet" },
-  { icon: Sparkles, name: "Ozonioterapia", text: "Serviço especial de cuidado oferecido pelo spa pet.", tag: "Spa pet" },
+  { icon: Sparkles, name: "Banho de Ozônio", text: "Um cuidado especial com ozônio durante o banho do seu pet.", tag: "Spa pet" },
   { icon: PawPrint, name: "Day care (creche)", text: "Um espaço para seu pet passar o dia com atenção e cuidado.", tag: "Diversão" },
+  { icon: BedDouble, name: "Hotel Pet", text: "Um espaço para seu pet ficar hospedado com atenção e carinho.", tag: "Hospedagem" },
 ];
 
 const benefits = [
