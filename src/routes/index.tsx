@@ -50,7 +50,7 @@ function HomePage() {
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
-          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#contato" onClick={closeMenu}>Contato</a>
+          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#espaco" onClick={closeMenu}>Nosso espaço</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#contato" onClick={closeMenu}>Contato</a>
           <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
         </nav>
       </header>
@@ -102,6 +102,17 @@ function HomePage() {
       <section className="about section-pad" id="sobre">
         <div className="about-photo"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1100&q=85" alt="Dois cachorros felizes juntos" /><span className="photo-caption"><PawPrint size={17}/> Cuidado que vem do coração</span></div>
         <div className="about-copy"><span className="eyebrow">Muito prazer, somos o Patas & Focinhos</span><h2>Seu melhor amigo<br/>em boas <em>patas.</em></h2><p>Acreditamos que cuidar de um pet é também cuidar de uma parte da família. Por isso, cada visita é feita com paciência, atenção e muito carinho.</p><div className="benefit-list">{benefits.map(([title, text]) => <div className="benefit" key={title}><span><Check size={16}/></span><div><b>{title}</b><small>{text}</small></div></div>)}</div><a className="button-primary" href="#contato">Venha conhecer <ArrowRight size={18}/></a></div>
+      </section>
+
+      <section className="spaces section-pad" id="espaco">
+        <div className="section-heading"><span className="eyebrow">Conheça nosso espaço</span><h2>Um ambiente feito para<br/><em>receber e cuidar.</em></h2><p>Veja de pertinho os cantinhos do Patas & Focinhos Spa Pet.</p></div>
+        <div className="spaces-grid">
+          <figure className="space-card space-feature"><img src="/images/espaco-fachada.jpg" alt="Fachada do Patas & Focinhos Spa Pet" loading="lazy"/><figcaption><b>Nosso espaço</b><span>Fachada do Patas & Focinhos</span></figcaption></figure>
+          <figure className="space-card"><img src="/images/espaco-recepcao.jpg" alt="Recepção e lojinha do spa pet" loading="lazy"/><figcaption><b>Recepção</b><span>Nosso cantinho de boas-vindas</span></figcaption></figure>
+          <figure className="space-card"><img src="/images/espaco-banho.jpg" alt="Área de banho dos pets" loading="lazy"/><figcaption><b>Área de banho</b><span>Higiene e cuidado em cada detalhe</span></figcaption></figure>
+          <figure className="space-card"><img src="/images/espaco-creche.jpg" alt="Espaço da creche para os pets" loading="lazy"/><figcaption><b>Nossa creche</b><span>Espaço para brincar e socializar</span></figcaption></figure>
+          <figure className="space-card"><img src="/images/espaco-tosa.jpg" alt="Área de tosa dos pets" loading="lazy"/><figcaption><b>Área de tosa</b><span>Cuidado e carinho com a pelagem</span></figcaption></figure>
+        </div>
       </section>
 
       <section className="quote-band"><span>“</span><p>Pequenos cuidados, grandes demonstrações de amor.</p><span>♡</span></section>
