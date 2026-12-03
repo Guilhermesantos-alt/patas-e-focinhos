@@ -15,19 +15,26 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
-  { icon: ShoppingBag, name: "Pet Shop", text: "Produtos e itens para o cuidado, o conforto e o dia a dia do seu melhor amigo.", tag: "Tudo para seu pet" },
-  { icon: Bath, name: "Banho e Tosa", text: "Higiene e cuidado com a pelagem para seu pet ficar limpinho e confortável.", tag: "Mais pedido" },
-  { icon: Sparkles, name: "Hidratação das patinhas", text: "Cuidado especial para manter as patinhas macias e bem cuidadas.", tag: "Carinho extra" },
-  { icon: Scissors, name: "Desembolo", text: "Cuidado delicado para remover nós e facilitar a manutenção da pelagem.", tag: "Pelagem em dia" },
-  { icon: Sparkles, name: "Hidratação", text: "Tratamento para ajudar a deixar os pelos macios, hidratados e brilhantes.", tag: "Bem-estar" },
-  { icon: Heart, name: "Penteados", text: "Um toque de charme para deixar seu pet ainda mais lindo.", tag: "Estilo" },
-  { icon: Scissors, name: "Corte de unhas", text: "Atenção ao comprimento das unhas para o conforto no dia a dia.", tag: "Cuidado" },
-  { icon: ShieldCheck, name: "Higiene bucal", text: "Cuidados de higiene para a saúde e o bem-estar bucal do seu pet.", tag: "Higiene" },
-  { icon: Sparkles, name: "Limpeza de ouvido", text: "Higienização cuidadosa da região externa dos ouvidos.", tag: "Atenção aos detalhes" },
-  { icon: Heart, name: "Cromoterapia", text: "Uma experiência de cuidado complementar durante o momento de spa.", tag: "Spa pet" },
-  { icon: Sparkles, name: "Banho de Ozônio", text: "Um cuidado especial com ozônio durante o banho do seu pet.", tag: "Spa pet" },
-  { icon: PawPrint, name: "Day care (creche)", text: "Um espaço para seu pet passar o dia com atenção e cuidado.", tag: "Diversão" },
-  { icon: BedDouble, name: "Hotel Pet", text: "Um espaço para seu pet ficar hospedado com atenção e carinho.", tag: "Hospedagem" },
+  { icon: ShoppingBag, name: "Pet Shop", text: "Produtos e itens para o cuidado, o conforto e o dia a dia do seu melhor amigo.", category: "Loja & produtos" },
+  { icon: Bath, name: "Banho e Tosa", text: "Higiene e cuidado com a pelagem para seu pet ficar limpinho e confortável.", category: "Banho & estética" },
+  { icon: Sparkles, name: "Hidratação das patinhas", text: "Cuidado especial para manter as patinhas macias e bem cuidadas.", category: "Banho & estética" },
+  { icon: Scissors, name: "Desembolo", text: "Cuidado delicado para remover nós e facilitar a manutenção da pelagem.", category: "Banho & estética" },
+  { icon: Sparkles, name: "Hidratação", text: "Tratamento para ajudar a deixar os pelos macios, hidratados e brilhantes.", category: "Banho & estética" },
+  { icon: Heart, name: "Penteados", text: "Um toque de charme para deixar seu pet ainda mais lindo.", category: "Banho & estética" },
+  { icon: Scissors, name: "Corte de unhas", text: "Atenção ao comprimento das unhas para o conforto no dia a dia.", category: "Banho & estética" },
+  { icon: ShieldCheck, name: "Higiene bucal", text: "Cuidados de higiene para a saúde e o bem-estar bucal do seu pet.", category: "Banho & estética" },
+  { icon: Sparkles, name: "Limpeza de ouvido", text: "Higienização cuidadosa da região externa dos ouvidos.", category: "Banho & estética" },
+  { icon: Heart, name: "Cromoterapia", text: "Uma experiência de cuidado complementar durante o momento de spa.", category: "Spa & bem-estar" },
+  { icon: Sparkles, name: "Banho de Ozônio", text: "Um cuidado especial com ozônio durante o banho do seu pet.", category: "Spa & bem-estar" },
+  { icon: PawPrint, name: "Day care (creche)", text: "Um espaço para seu pet passar o dia com atenção e cuidado.", category: "Creche & hospedagem" },
+  { icon: BedDouble, name: "Hotel Pet", text: "Um espaço para seu pet ficar hospedado com atenção e carinho.", category: "Creche & hospedagem" },
+];
+
+const serviceGroups = [
+  { name: "Banho & estética", intro: "Higiene, beleza e cuidados especiais para manter seu pet confortável." },
+  { name: "Spa & bem-estar", intro: "Momentos extras de cuidado para seu companheiro relaxar e se sentir bem." },
+  { name: "Creche & hospedagem", intro: "Atenção, companhia e acolhimento enquanto você cuida da sua rotina." },
+  { name: "Loja & produtos", intro: "Itens selecionados para acompanhar o cuidado do seu pet em casa." },
 ];
 
 const benefits = [
@@ -77,7 +84,7 @@ function HomePage() {
 
       <section className="services section-pad" id="servicos">
         <div className="section-heading"><span className="eyebrow">Nosso carinho em forma de serviço</span><h2>Um cuidado para cada<br/><em>patinha.</em></h2><p>Tudo pensado para deixar seu melhor amigo limpinho, confortável e cheio de alegria.</p></div>
-        <div className="service-grid">{services.map((service) => { const Icon = service.icon; return <article className="service-card" key={service.name}><div className="service-icon"><Icon size={27}/></div><span className="service-tag">{service.tag}</span><h3>{service.name}</h3><p>{service.text}</p><a href={bookingUrl}>Tenho interesse <ArrowRight size={16}/></a></article>; })}</div>
+        <div className="service-groups">{serviceGroups.map((group, index) => <div className="service-group" key={group.name}><div className="service-group-heading"><span className="service-group-number">0{index + 1}</span><div><h3>{group.name}</h3><p>{group.intro}</p></div></div><div className="service-grid">{services.filter((service) => service.category === group.name).map((service) => { const Icon = service.icon; return <article className="service-card" key={service.name}><div className="service-icon"><Icon size={25}/></div><div className="service-card-copy"><h4>{service.name}</h4><p>{service.text}</p><a href={bookingUrl}>Tenho interesse <ArrowRight size={15}/></a></div></article>; })}</div></div>)}</div>
       </section>
 
       <section className="vaccines section-pad" id="vacinacao">
