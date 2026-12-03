@@ -713,3 +713,38 @@
   .pet-site .contact-actions{align-items:stretch;flex-direction:column}
   .pet-site .contact-actions>a{justify-content:center}
 }
+
+
+/* Contrast correction: white text on deep-blue surfaces */
+.pet-site .pet-header,
+.pet-site .pet-header .brand,
+.pet-site .pet-header .nav-links>a:not(.nav-cta),
+.pet-site .hero,
+.pet-site .hero h1,
+.pet-site .hero-copy>p,
+.pet-site .hero-note b,
+.pet-site .hero-note small,
+.pet-site .hero .text-link,
+.pet-site .location,
+.pet-site .location-heading h2,
+.pet-site .location-heading>p,
+.pet-site .location-heading .eyebrow,
+.pet-site .contact:not(.contact-card),
+.pet-site .pet-footer,
+.pet-site .pet-footer>p,
+.pet-site .pet-footer .copyright{
+  color:#FFFFFF!important;
+}
+.pet-site .location-info,
+.pet-site .location-info h3,
+.pet-site .location-info .location-address,
+.pet-site .location-info .location-hint,
+.pet-site .location-info .location-icon{
+  color:var(--pet-blue)!important;
+}
+.pet-site .contact-card,
+.pet-site .contact-card h2,
+.pet-site .contact-card .contact-copy>p,
+.pet-site .contact-card .contact-details p{
+  color:var(--pet-blue)!important;
+}
