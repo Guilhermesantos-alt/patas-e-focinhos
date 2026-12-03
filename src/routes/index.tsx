@@ -53,7 +53,7 @@ function HomePage() {
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
           <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#avaliacoes" onClick={closeMenu}>Avaliações</a><a href="#localizacao" onClick={closeMenu}>Localização</a><a href="#contato" onClick={closeMenu}>Contato</a>
-          <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
+          <a className="instagram-cta" href="https://www.instagram.com/patasefocinhosspa/" target="_blank" rel="noreferrer"><Instagram size={16}/> Instagram</a><a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
         </nav>
       </header>
 
@@ -156,7 +156,7 @@ function HomePage() {
       </section>
 
       <section className="contact section-pad" id="contato">
-        <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><div className="contact-details"><p><MapPin size={17}/> Rua Martim Burchard, 312 – Brás – São Paulo</p><p><Phone size={17}/> (11) 96542-5386</p><p><Instagram size={17}/> @patasefocinhosspa</p></div><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
+        <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><div className="contact-details"><p><MapPin size={17}/> Rua Martim Burchard, 312 – Brás – São Paulo</p><p><Phone size={17}/> (11) 96542-5386</p><p><Instagram size={17}/> @patasefocinhosspa</p></div><div className="contact-actions"><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a><a className="instagram-button" href="https://www.instagram.com/patasefocinhosspa/" target="_blank" rel="noreferrer"><Instagram size={18}/> Acompanhe no Instagram</a></div></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
       </section>
 
       <footer className="pet-footer"><a className="brand footer-brand" href="#inicio"><img className="brand-logo footer-logo" src="/patas-focinhos-logo.png" alt="Patas & Focinhos Spa Pet" /></a><p>Feito com amor para quem ama sem medida. ♡</p><span className="copyright">© {new Date().getFullYear()} Patas & Focinhos Spa Pet</span></footer>
