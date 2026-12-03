@@ -826,3 +826,43 @@
   .pet-site .service-icon{width:42px;height:42px;border-radius:13px}
   .pet-site .service-card h4{font-size:18px}
 }
+
+
+/* Services layout: wider category blocks to reduce the long vertical flow */
+@media(min-width:901px){
+  .pet-site .service-groups{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:start;
+    column-gap:22px;
+    row-gap:28px;
+    max-width:1180px;
+  }
+  .pet-site .service-group:first-child{grid-column:1 / -1}
+  .pet-site .service-group:first-child .service-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+  }
+  .pet-site .service-group:not(:first-child) .service-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .pet-site .service-group-heading{max-width:none}
+  .pet-site .service-card{
+    grid-template-columns:40px minmax(0,1fr);
+    gap:11px;
+    padding:17px 15px;
+  }
+  .pet-site .service-icon{width:40px;height:40px;border-radius:13px}
+}
+@media(min-width:561px) and (max-width:900px){
+  .pet-site .service-groups{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:30px 18px;
+  }
+  .pet-site .service-group:first-child{grid-column:1 / -1}
+  .pet-site .service-group:first-child .service-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .pet-site .service-group:not(:first-child) .service-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
