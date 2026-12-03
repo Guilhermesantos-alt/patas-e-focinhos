@@ -307,3 +307,155 @@
 @media(min-width:1201px){
  .pet-site .pet-header,.pet-site .pet-footer{max-width:none;padding-left:max(30px,calc((100% - 1140px)/2));padding-right:max(30px,calc((100% - 1140px)/2))}
 }
+
+/* =========================================================
+   FINAL COLOR AUDIT — official Patas & Focinhos palette
+   Main palette: #14558C / #56C8E9 / #F56B04 / #F2FBFD
+   ========================================================= */
+.pet-site{
+  --pet-blue:#14558C;
+  --pet-turquoise:#56C8E9;
+  --pet-orange:#F56B04;
+  --pet-white:#F2FBFD;
+  --pet-ink:#082B45;
+  background:var(--pet-blue)!important;
+  color:var(--pet-white);
+}
+
+/* Dark blue foundation */
+.pet-site .announcement,
+.pet-site .pet-header,
+.pet-site .hero,
+.pet-site .contact,
+.pet-site .pet-footer{
+  background-color:var(--pet-blue)!important;
+  color:var(--pet-white);
+}
+.pet-site .announcement{
+  background-color:var(--pet-orange)!important;
+  color:var(--pet-ink)!important;
+}
+.pet-site .announcement span{color:var(--pet-ink)}
+.pet-site .brand,
+.pet-site .pet-footer .brand,
+.pet-site .nav-links{color:var(--pet-white)}
+.pet-site .brand-logo{background:var(--pet-white)}
+.pet-site .mobile-menu{color:var(--pet-white)}
+.pet-site .nav-links>a:not(.nav-cta){color:var(--pet-white)}
+.pet-site .nav-links>a:not(.nav-cta):hover{color:var(--pet-turquoise)}
+.pet-site .nav-cta,
+.pet-site .button-primary{
+  background:var(--pet-orange);
+  color:var(--pet-ink)!important;
+  box-shadow:0 8px 22px #071f3c38;
+}
+.pet-site .nav-cta:hover,
+.pet-site .button-primary:hover{
+  background:var(--pet-turquoise);
+  color:var(--pet-blue)!important;
+}
+
+/* Hero — legible text on deep blue */
+.pet-site .hero h1{color:var(--pet-white)}
+.pet-site .hero h1 em{color:var(--pet-orange)}
+.pet-site .hero .eyebrow,
+.pet-site .hero-copy>p,
+.pet-site .hero-note b,
+.pet-site .hero-note small,
+.pet-site .text-link{color:var(--pet-white)}
+.pet-site .hero .eyebrow svg,
+.pet-site .hero-deco{color:var(--pet-turquoise)}
+.pet-site .text-link{border-color:var(--pet-orange)}
+.pet-site .note-paws,
+.pet-site .floating-icon{background:var(--pet-turquoise);color:var(--pet-blue)}
+.pet-site .floating-card{background:var(--pet-white);color:var(--pet-blue)}
+.pet-site .floating-card b{color:var(--pet-blue)}
+.pet-site .floating-card small{color:#315F79}
+.pet-site .hero-sticker{background:var(--pet-orange);color:var(--pet-ink)}
+
+/* Turquoise highlight strip */
+.pet-site .trust-strip{background:var(--pet-turquoise)!important}
+.pet-site .trust-strip>div,
+.pet-site .trust-strip b{color:var(--pet-ink)}
+.pet-site .trust-strip small{color:var(--pet-ink)}
+.pet-site .trust-strip svg{color:var(--pet-blue)}
+
+/* Services — light surface, deep-blue typography */
+.pet-site .services{background:var(--pet-white)!important;color:var(--pet-blue)}
+.pet-site .services .section-heading h2{color:var(--pet-blue)}
+.pet-site .services .section-heading h2 em{color:var(--pet-orange)}
+.pet-site .services .section-heading .eyebrow{color:var(--pet-blue)}
+.pet-site .services .section-heading>p{color:var(--pet-ink)}
+.pet-site .service-card{
+  background:var(--pet-white);
+  border-color:#C8EAF4;
+  color:var(--pet-blue);
+}
+.pet-site .service-card h3{color:var(--pet-blue)}
+.pet-site .service-card p{color:#315F79}
+.pet-site .service-icon{background:var(--pet-turquoise);color:var(--pet-blue)}
+.pet-site .service-tag{background:var(--pet-orange);color:var(--pet-ink)}
+.pet-site .service-card>a{color:var(--pet-blue)}
+.pet-site .service-card>a svg{color:var(--pet-orange)}
+.pet-site .service-card:hover{box-shadow:0 15px 35px #14558C20}
+
+/* Vaccination — turquoise section and pale panel */
+.pet-site .vaccines{background:var(--pet-turquoise)!important;color:var(--pet-ink)}
+.pet-site .vaccine-intro .eyebrow,
+.pet-site .vaccine-intro h2{color:var(--pet-blue)}
+.pet-site .vaccine-intro h2 em{color:var(--pet-ink)}
+.pet-site .vaccine-intro>p{color:var(--pet-ink)}
+.pet-site .vaccine-panel{background:var(--pet-white);border-color:#B9E5F1}
+.pet-site .vaccine-panel-heading b,
+.pet-site .vaccine-list b{color:var(--pet-blue)}
+.pet-site .vaccine-panel-heading small,
+.pet-site .vaccine-list small,
+.pet-site .travel-alert p,
+.pet-site .vaccine-reminder,
+.pet-site .vaccine-note{color:var(--pet-ink)}
+.pet-site .vaccine-icon,
+.pet-site .vaccine-list>div>svg{background:var(--pet-orange);color:var(--pet-ink)}
+.pet-site .travel-alert{background:#FFF0DF;border-left-color:var(--pet-orange);color:var(--pet-ink)}
+.pet-site .vaccine-note{opacity:.82}
+
+/* About — turquoise background, dark readable text */
+.pet-site .about{background:var(--pet-turquoise)!important;color:var(--pet-ink)}
+.pet-site .about h2{color:var(--pet-blue)}
+.pet-site .about h2 em{color:var(--pet-ink)}
+.pet-site .about .eyebrow{color:var(--pet-blue)}
+.pet-site .about-copy>p,
+.pet-site .benefit b,
+.pet-site .benefit small{color:var(--pet-ink)}
+.pet-site .benefit>span{background:var(--pet-white);color:var(--pet-blue)}
+.pet-site .photo-caption{background:var(--pet-white);color:var(--pet-blue)}
+
+/* Quote and contact */
+.pet-site .quote-band{background:var(--pet-orange)!important;color:var(--pet-ink)}
+.pet-site .quote-band p,
+.pet-site .quote-band>span{color:var(--pet-ink)}
+.pet-site .contact h2{color:var(--pet-white)}
+.pet-site .contact h2 em{color:var(--pet-orange)}
+.pet-site .contact .eyebrow,
+.pet-site .contact-copy>p{color:var(--pet-white)}
+.pet-site .contact-card{background:var(--pet-white)!important;color:var(--pet-blue)}
+.pet-site .contact-card h2{color:var(--pet-blue)}
+.pet-site .contact-card h2 em{color:var(--pet-orange)}
+.pet-site .contact-card .eyebrow,
+.pet-site .contact-card .contact-copy>p{color:var(--pet-ink)}
+.pet-site .contact-details p{color:var(--pet-blue)}
+.pet-site .contact-details svg{color:var(--pet-orange)}
+.pet-site .button-light{background:var(--pet-orange);color:var(--pet-ink)}
+.pet-site .button-light:hover{background:var(--pet-turquoise);color:var(--pet-blue)}
+
+/* Footer and keyboard focus */
+.pet-site .pet-footer>p,
+.pet-site .copyright{color:var(--pet-white)}
+.pet-site :is(a,button):focus-visible{
+  outline:3px solid var(--pet-orange);
+  outline-offset:4px;
+}
+@media(max-width:800px){
+  .pet-site .nav-links{background:var(--pet-blue)!important;color:var(--pet-white)}
+  .pet-site .nav-links>a:not(.nav-cta){color:var(--pet-white)}
+  .pet-site .mobile-menu{color:var(--pet-white)}
+}
