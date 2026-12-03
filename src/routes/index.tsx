@@ -45,8 +45,7 @@ const benefits = [
 
 function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const whatsapp = "5511965425386";
-  const bookingUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Gostaria de agendar um horário para meu pet.")}`;
+  const bookingUrl = "https://api.whatsapp.com/send/?phone=5511965425386&text&type=phone_number&app_absent=0&utm_source=ig";
 
   const closeMenu = () => setMenuOpen(false);
 
