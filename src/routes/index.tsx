@@ -50,7 +50,7 @@ function HomePage() {
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
-          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#contato" onClick={closeMenu}>Contato</a>
+          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#localizacao" onClick={closeMenu}>Localização</a><a href="#contato" onClick={closeMenu}>Contato</a>
           <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
         </nav>
       </header>
@@ -106,6 +106,27 @@ function HomePage() {
 
 
       <section className="quote-band"><span>“</span><p>Pequenos cuidados, grandes demonstrações de amor.</p><span>♡</span></section>
+
+
+      <section className="location section-pad" id="localizacao">
+        <div className="location-heading">
+          <span className="eyebrow"><MapPin size={16}/> Estamos esperando por vocês</span>
+          <h2>Venha nos <em>visitar!</em></h2>
+          <p>Traga seu melhor amigo para conhecer nosso espaço. Será um prazer receber vocês!</p>
+        </div>
+        <div className="location-card">
+          <div className="location-info">
+            <span className="location-icon"><MapPin size={25}/></span>
+            <h3>Como chegar</h3>
+            <p className="location-address">Rua Martim Burchard, 312<br/>Brás – São Paulo, SP</p>
+            <p className="location-hint">Consulte a rota no Google Maps e venha com tranquilidade.</p>
+            <a className="button-primary" href="https://share.google/4lbir0WBiNGuZg5TE" target="_blank" rel="noreferrer">Abrir rota no Google Maps <ArrowRight size={18}/></a>
+          </div>
+          <div className="location-map">
+            <iframe title="Mapa de localização do Patas & Focinhos Spa Pet" src="https://maps.google.com/maps?q=Rua%20Martim%20Burchard%2C%20312%2C%20Br%C3%A1s%2C%20S%C3%A3o%20Paulo%2C%20SP&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          </div>
+        </div>
+      </section>
 
       <section className="contact section-pad" id="contato">
         <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><div className="contact-details"><p><MapPin size={17}/> Rua Martim Burchard, 312 – Brás – São Paulo</p><p><Phone size={17}/> (11) 96542-5386</p><p><Instagram size={17}/> @patasefocinhosspa</p></div><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
