@@ -1,23 +1,89 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import {
+  ArrowRight, Bath, Check, ChevronDown, Clock3, Heart, Instagram,
+  MapPin, Menu, PawPrint, Scissors, ShieldCheck, Sparkles, Star, X,
+} from "lucide-react";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Patas & Focinhos Spa Pet | Cuidado e carinho para seu pet" },
+      { name: "description", content: "Banho, tosa e momentos de cuidado para seu melhor amigo. Conheça o Patas & Focinhos Spa Pet." },
+    ],
+  }),
+  component: HomePage,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+const services = [
+  { icon: Bath, name: "Banho & cuidado", text: "Um banho gostoso, com produtos adequados e muito carinho em cada etapa.", tag: "O queridinho" },
+  { icon: Scissors, name: "Tosa com estilo", text: "Cuidado com a pelagem respeitando o conforto, a raça e o jeitinho do seu pet.", tag: "Do jeitinho dele" },
+  { icon: Sparkles, name: "Hidratação & spa", text: "Um momento especial para cuidar da pele e deixar os pelos macios e brilhantes.", tag: "Momento relax" },
+];
+
+const benefits = [
+  ["Carinho de verdade", "Cada pet é único e merece atenção individual."],
+  ["Ambiente acolhedor", "Um espaço pensado para o bem-estar do seu companheiro."],
+  ["Cuidado em cada detalhe", "Atenção à higiene, ao conforto e à segurança."],
+];
+
+function HomePage() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const whatsapp = import.meta.env.VITE_WHATSAPP_NUMBER as string | undefined;
+  const bookingUrl = whatsapp ? `https://wa.me/${whatsapp.replace(/\\D/g, "")}?text=${encodeURIComponent("Olá! Gostaria de agendar um horário para meu pet.")}` : "#agendamento";
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="pet-site">
+      <div className="announcement"><PawPrint size={15} /> Um cuidado especial para quem enche sua vida de amor <span>♡</span></div>
+      <header className="pet-header">
+        <a className="brand" href="#inicio" aria-label="Patas e Focinhos - início">
+          <span className="brand-mark"><PawPrint size={25} /></span>
+          <span><strong>Patas <i>&</i> Focinhos</strong><small>SPA PET</small></span>
+        </a>
+        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
+        <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
+          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#contato" onClick={closeMenu}>Contato</a>
+          <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
+        </nav>
+      </header>
+
+      <section className="hero" id="inicio">
+        <div className="hero-copy">
+          <span className="eyebrow"><Heart size={15} fill="currentColor" /> Amor em forma de cuidado</span>
+          <h1>Seu pet merece<br />um dia de <em>spa.</em></h1>
+          <p>Mais do que banho e tosa: um momento de carinho, cuidado e bem-estar para quem faz parte da sua família.</p>
+          <div className="hero-actions"><a className="button-primary" href={bookingUrl}>Quero agendar <ArrowRight size={18} /></a><a className="text-link" href="#servicos">Conheça nossos serviços</a></div>
+          <div className="hero-note"><span className="note-paws"><PawPrint size={17}/></span><span><b>Feito com carinho</b><small>Porque eles merecem o melhor.</small></span></div>
+        </div>
+        <div className="hero-visual">
+          <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1200&q=85" alt="Cachorrinho recebendo carinho" />
+          <div className="floating-card"><span className="floating-icon"><Heart size={18} fill="currentColor" /></span><span><b>Carinho em cada detalhe</b><small>O bem-estar vem primeiro</small></span></div>
+          <div className="hero-sticker">feito com<br/><b>amor</b> ♡</div>
+        </div>
+        <div className="hero-deco deco-one">✳</div><div className="hero-deco deco-two">✳</div>
+      </section>
+
+      <section className="trust-strip"><div><ShieldCheck/><span><b>Cuidado responsável</b><small>Respeito ao seu pet</small></span></div><div><Heart/><span><b>Atendimento carinhoso</b><small>Um pet por vez, com atenção</small></span></div><div><Sparkles/><span><b>Momentos especiais</b><small>Bem-estar de focinho a patinha</small></span></div></section>
+
+      <section className="services section-pad" id="servicos">
+        <div className="section-heading"><span className="eyebrow">Nosso carinho em forma de serviço</span><h2>Um cuidado para cada<br/><em>patinha.</em></h2><p>Tudo pensado para deixar seu melhor amigo limpinho, confortável e cheio de alegria.</p></div>
+        <div className="service-grid">{services.map((service) => { const Icon = service.icon; return <article className="service-card" key={service.name}><div className="service-icon"><Icon size={27}/></div><span className="service-tag">{service.tag}</span><h3>{service.name}</h3><p>{service.text}</p><a href={bookingUrl}>Tenho interesse <ArrowRight size={16}/></a></article>; })}</div>
+      </section>
+
+      <section className="about section-pad" id="sobre">
+        <div className="about-photo"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1100&q=85" alt="Dois cachorros felizes juntos" /><span className="photo-caption"><PawPrint size={17}/> Cuidado que vem do coração</span></div>
+        <div className="about-copy"><span className="eyebrow">Muito prazer, somos o Patas & Focinhos</span><h2>Seu melhor amigo<br/>em boas <em>patas.</em></h2><p>Acreditamos que cuidar de um pet é também cuidar de uma parte da família. Por isso, cada visita é feita com paciência, atenção e muito carinho.</p><div className="benefit-list">{benefits.map(([title, text]) => <div className="benefit" key={title}><span><Check size={16}/></span><div><b>{title}</b><small>{text}</small></div></div>)}</div><a className="button-primary" href="#contato">Venha conhecer <ArrowRight size={18}/></a></div>
+      </section>
+
+      <section className="quote-band"><span>“</span><p>Pequenos cuidados, grandes demonstrações de amor.</p><span>♡</span></section>
+
+      <section className="contact section-pad" id="contato">
+        <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
+      </section>
+
+      <footer className="pet-footer"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><PawPrint size={23}/></span><span><strong>Patas <i>&</i> Focinhos</strong><small>SPA PET</small></span></a><p>Feito com amor para quem ama sem medida. ♡</p><span className="copyright">© {new Date().getFullYear()} Patas & Focinhos Spa Pet</span></footer>
+    </main>
   );
 }
