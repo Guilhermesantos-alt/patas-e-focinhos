@@ -46,7 +46,7 @@ function HomePage() {
       <div className="announcement"><PawPrint size={15} /> Um cuidado especial para quem enche sua vida de amor <span>♡</span></div>
       <header className="pet-header">
         <a className="brand" href="#inicio" aria-label="Patas e Focinhos - início">
-          <img className="brand-logo" src="/patas-focinhos-logo.svg" alt="Patas & Focinhos Spa Pet" />
+          <img className="brand-logo" src="/patas-focinhos-logo.png" alt="Patas & Focinhos Spa Pet" />
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
@@ -111,7 +111,7 @@ function HomePage() {
         <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><div className="contact-details"><p><MapPin size={17}/> Rua Martim Burchard, 312 – Brás – São Paulo</p><p><Phone size={17}/> (11) 96542-5386</p><p><Instagram size={17}/> @patasefocinhosspa</p></div><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
       </section>
 
-      <footer className="pet-footer"><a className="brand footer-brand" href="#inicio"><img className="brand-logo footer-logo" src="/patas-focinhos-logo.svg" alt="Patas & Focinhos Spa Pet" /></a><p>Feito com amor para quem ama sem medida. ♡</p><span className="copyright">© {new Date().getFullYear()} Patas & Focinhos Spa Pet</span></footer>
+      <footer className="pet-footer"><a className="brand footer-brand" href="#inicio"><img className="brand-logo footer-logo" src="/patas-focinhos-logo.png" alt="Patas & Focinhos Spa Pet" /></a><p>Feito com amor para quem ama sem medida. ♡</p><span className="copyright">© {new Date().getFullYear()} Patas & Focinhos Spa Pet</span></footer>
     </main>
   );
 }
