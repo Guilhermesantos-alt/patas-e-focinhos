@@ -239,3 +239,8 @@
 .pet-site .contact-details svg{color:#e98219;flex:none}
 @media(max-width:800px){.pet-site .vaccines{grid-template-columns:1fr;gap:28px}.pet-site .vaccine-panel{padding:24px 20px}.pet-site .vaccine-list{grid-template-columns:1fr 1fr;gap:18px 10px}}
 @media(max-width:420px){.pet-site .vaccine-list{grid-template-columns:1fr}}
+
+/* Official Patas & Focinhos logo */
+.pet-site .brand{display:flex;align-items:center;gap:10px}
+.pet-site .brand-logo{display:block;width:62px;height:62px;object-fit:contain;border-radius:50%;background:#fff;flex:none}
+.pet-site .footer-logo{width:54px;height:54px}
