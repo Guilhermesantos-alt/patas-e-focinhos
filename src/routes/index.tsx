@@ -15,9 +15,17 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
-  { icon: Bath, name: "Banho & cuidado", text: "Um banho gostoso, com produtos adequados e muito carinho em cada etapa.", tag: "O queridinho" },
-  { icon: Scissors, name: "Tosa com estilo", text: "Cuidado com a pelagem respeitando o conforto, a raça e o jeitinho do seu pet.", tag: "Do jeitinho dele" },
-  { icon: Sparkles, name: "Hidratação & spa", text: "Um momento especial para cuidar da pele e deixar os pelos macios e brilhantes.", tag: "Momento relax" },
+  { icon: Bath, name: "Banho e Tosa", text: "Higiene e cuidado com a pelagem para seu pet ficar limpinho e confortável.", tag: "Mais pedido" },
+  { icon: Sparkles, name: "Hidratação das patinhas", text: "Cuidado especial para manter as patinhas macias e bem cuidadas.", tag: "Carinho extra" },
+  { icon: Scissors, name: "Desembolo", text: "Cuidado delicado para remover nós e facilitar a manutenção da pelagem.", tag: "Pelagem em dia" },
+  { icon: Sparkles, name: "Hidratação", text: "Tratamento para ajudar a deixar os pelos macios, hidratados e brilhantes.", tag: "Bem-estar" },
+  { icon: Heart, name: "Penteados", text: "Um toque de charme para deixar seu pet ainda mais lindo.", tag: "Estilo" },
+  { icon: Scissors, name: "Corte de unhas", text: "Atenção ao comprimento das unhas para o conforto no dia a dia.", tag: "Cuidado" },
+  { icon: ShieldCheck, name: "Higiene bucal", text: "Cuidados de higiene para a saúde e o bem-estar bucal do seu pet.", tag: "Higiene" },
+  { icon: Sparkles, name: "Limpeza de ouvido", text: "Higienização cuidadosa da região externa dos ouvidos.", tag: "Atenção aos detalhes" },
+  { icon: Heart, name: "Cromoterapia", text: "Uma experiência de cuidado complementar durante o momento de spa.", tag: "Spa pet" },
+  { icon: Sparkles, name: "Ozonioterapia", text: "Serviço especial de cuidado oferecido pelo spa pet.", tag: "Spa pet" },
+  { icon: PawPrint, name: "Day care (creche)", text: "Um espaço para seu pet passar o dia com atenção e cuidado.", tag: "Diversão" },
 ];
 
 const benefits = [
