@@ -665,3 +665,17 @@
   .pet-site .google-rating-score strong{font-size:54px}
   .pet-site .review-highlights{padding:26px 22px}
 }
+
+/* Friendly, playful pet-brand typography */
+.pet-site{font-family:'Nunito',sans-serif;font-weight:600;letter-spacing:0}
+.pet-site h1,.pet-site h2,.pet-site h3,.pet-site .brand strong,.pet-site .google-rating-score strong{font-family:'Lilita One',cursive!important;font-weight:400!important;letter-spacing:.01em!important}
+.pet-site .hero h1,.pet-site .section-heading h2,.pet-site .about h2,.pet-site .contact h2,.pet-site .location-heading h2,.pet-site .reviews-heading h2{line-height:1.08;letter-spacing:.005em!important}
+.pet-site h1 em,.pet-site h2 em,.pet-site h3 em{font-family:'Lilita One',cursive!important;font-style:normal;font-weight:400!important}
+.pet-site p,.pet-site a,.pet-site button,.pet-site small,.pet-site .eyebrow,.pet-site .nav-links{font-family:'Nunito',sans-serif}
+.pet-site .eyebrow{font-weight:900;letter-spacing:.09em}
+.pet-site .nav-links{font-weight:800}
+.pet-site .nav-cta,.pet-site .button-primary,.pet-site .button-light{font-weight:900;border-radius:999px}
+.pet-site .service-card,.pet-site .floating-card,.pet-site .contact-card,.pet-site .location-card,.pet-site .google-rating-card{border-radius:26px}
+.pet-site .service-card h3,.pet-site .review-highlights h3,.pet-site .location-info h3{line-height:1.15}
+.pet-site .service-tag{border-radius:999px;font-weight:900}
+.pet-site .hero-note b,.pet-site .benefit b,.pet-site .vaccine-list b,.pet-site .review-highlights b{font-weight:900}
