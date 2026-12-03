@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import {
-  ArrowRight, Bath, Check, Heart, Menu, PawPrint, Scissors, ShieldCheck, Sparkles, X,
+  ArrowRight, Bath, CalendarDays, Check, Heart, Instagram, MapPin, Menu, PawPrint, Phone, Scissors, ShieldCheck, Sparkles, Syringe, X,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -36,8 +36,8 @@ const benefits = [
 
 function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const whatsapp = import.meta.env.VITE_WHATSAPP_NUMBER as string | undefined;
-  const bookingUrl = whatsapp ? `https://wa.me/${whatsapp.replace(/\\D/g, "")}?text=${encodeURIComponent("Olá! Gostaria de agendar um horário para meu pet.")}` : "#agendamento";
+  const whatsapp = "5511965425386";
+  const bookingUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Gostaria de agendar um horário para meu pet.")}`;
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -51,7 +51,7 @@ function HomePage() {
         </a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Abrir menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
-          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#contato" onClick={closeMenu}>Contato</a>
+          <a href="#inicio" onClick={closeMenu}>Início</a><a href="#servicos" onClick={closeMenu}>Serviços</a><a href="#sobre" onClick={closeMenu}>Nosso cuidado</a><a href="#vacinacao" onClick={closeMenu}>Vacinação</a><a href="#contato" onClick={closeMenu}>Contato</a>
           <a className="nav-cta" href={bookingUrl}>Agendar horário <ArrowRight size={16} /></a>
         </nav>
       </header>
@@ -79,6 +79,27 @@ function HomePage() {
         <div className="service-grid">{services.map((service) => { const Icon = service.icon; return <article className="service-card" key={service.name}><div className="service-icon"><Icon size={27}/></div><span className="service-tag">{service.tag}</span><h3>{service.name}</h3><p>{service.text}</p><a href={bookingUrl}>Tenho interesse <ArrowRight size={16}/></a></article>; })}</div>
       </section>
 
+      <section className="vaccines section-pad" id="vacinacao">
+        <div className="vaccine-intro">
+          <span className="eyebrow"><Syringe size={16}/> Saúde e prevenção</span>
+          <h2>Vai viajar com seu pet?<br/><em>Não deixe a vacinação para a última hora!</em></h2>
+          <p>Com a chegada das férias, viagens e confraternizações, é hora de colocar a saúde do seu melhor amigo em dia! No Patas & Focinhos Spa Pet, estamos com a agenda de vacinação aberta para cuidar de quem faz parte da sua família. 💗</p>
+        </div>
+        <div className="vaccine-panel">
+          <div className="vaccine-panel-heading"><span className="vaccine-icon"><Syringe size={25}/></span><div><b>Vacinas disponíveis</b><small>Consulte nossa equipe e agende</small></div></div>
+          <div className="vaccine-list">
+            <div><Check/><span><b>V10</b><small>Proteção contra doenças importantes.</small></span></div>
+            <div><Check/><span><b>Giardia</b><small>Prevenção contra a giardíase.</small></span></div>
+            <div><Check/><span><b>Gripe</b><small>Proteção contra doenças respiratórias.</small></span></div>
+            <div><Check/><span><b>Raiva</b><small>Proteção essencial para a saúde do seu pet e de todos ao redor.</small></span></div>
+          </div>
+          <div className="travel-alert"><b>✈️ Vai viajar? Fique atento!</b><p>Antes de pegar a estrada ou embarcar com seu companheiro, verifique a carteirinha de vacinação e os requisitos exigidos para o destino. Algumas vacinas precisam ser aplicadas com antecedência para garantir a proteção adequada.</p></div>
+          <p className="vaccine-reminder">💗 Não espere chegar a data da viagem! Antecipe os cuidados e proporcione mais segurança, saúde e tranquilidade para seu melhor amigo.</p>
+          <a className="button-primary" href={bookingUrl}><CalendarDays size={18}/> Agende agora <ArrowRight size={18}/></a>
+          <small className="vaccine-note">A indicação e o calendário de vacinação devem ser avaliados pelo médico-veterinário, conforme a saúde, idade e histórico do animal.</small>
+        </div>
+      </section>
+
       <section className="about section-pad" id="sobre">
         <div className="about-photo"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1100&q=85" alt="Dois cachorros felizes juntos" /><span className="photo-caption"><PawPrint size={17}/> Cuidado que vem do coração</span></div>
         <div className="about-copy"><span className="eyebrow">Muito prazer, somos o Patas & Focinhos</span><h2>Seu melhor amigo<br/>em boas <em>patas.</em></h2><p>Acreditamos que cuidar de um pet é também cuidar de uma parte da família. Por isso, cada visita é feita com paciência, atenção e muito carinho.</p><div className="benefit-list">{benefits.map(([title, text]) => <div className="benefit" key={title}><span><Check size={16}/></span><div><b>{title}</b><small>{text}</small></div></div>)}</div><a className="button-primary" href="#contato">Venha conhecer <ArrowRight size={18}/></a></div>
@@ -87,7 +108,7 @@ function HomePage() {
       <section className="quote-band"><span>“</span><p>Pequenos cuidados, grandes demonstrações de amor.</p><span>♡</span></section>
 
       <section className="contact section-pad" id="contato">
-        <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
+        <div className="contact-card"><div className="contact-copy"><span className="eyebrow">Vamos cuidar de quem você ama?</span><h2>Um banho de carinho<br/>está esperando por <em>ele.</em></h2><p>Entre em contato para tirar dúvidas e combinar o melhor horário para seu pet.</p><div className="contact-details"><p><MapPin size={17}/> Rua Martim Burchard, 312 – Brás – São Paulo</p><p><Phone size={17}/> (11) 96542-5386</p><p><Instagram size={17}/> @patasefocinhosspa</p></div><a className="button-light" href={bookingUrl}>Agendar pelo WhatsApp <ArrowRight size={18}/></a></div><div className="contact-art"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" alt="Cachorro golden retriever sorrindo" /></div></div>
       </section>
 
       <footer className="pet-footer"><a className="brand footer-brand" href="#inicio"><span className="brand-mark"><PawPrint size={23}/></span><span><strong>Patas <i>&</i> Focinhos</strong><small>SPA PET</small></span></a><p>Feito com amor para quem ama sem medida. ♡</p><span className="copyright">© {new Date().getFullYear()} Patas & Focinhos Spa Pet</span></footer>
