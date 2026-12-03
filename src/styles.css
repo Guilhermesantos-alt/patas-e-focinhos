@@ -284,3 +284,26 @@
 .pet-site .travel-alert{background:#fff0df;border-left-color:#F28B24;color:#14558C}
 .pet-site .travel-alert p,.pet-site .vaccine-reminder{color:#315f79}.pet-site .vaccine-note{color:#66889a}
 @media(max-width:800px){.pet-site .nav-links{background:#14558C;color:#F2FBFD}.pet-site .mobile-menu{color:#F2FBFD}}
+
+/* Final palette pass: force section backgrounds to the official brand colors */
+.pet-site{background:#14558C!important;color:#F2FBFD}
+.pet-site .announcement{background:#F28B24!important;color:#14558C!important}
+.pet-site .pet-header{background:#14558C!important;color:#F2FBFD}
+.pet-site .hero{background:#14558C!important;color:#F2FBFD}
+.pet-site .trust-strip{background:#56C8E9!important}
+.pet-site .services{background:#F2FBFD!important;color:#14558C}
+.pet-site .about{background:#56C8E9!important;color:#14558C}
+.pet-site .quote-band{background:#F28B24!important;color:#14558C}
+.pet-site .contact{background:#14558C!important;color:#F2FBFD}
+.pet-site .contact-card{background:#F2FBFD!important;color:#14558C}
+.pet-site .vaccines{background:#56C8E9!important;color:#14558C}
+.pet-site .pet-footer{background:#14558C!important;color:#F2FBFD}
+.pet-site .services .section-heading h2{color:#14558C}
+.pet-site .services .section-heading h2 em{color:#F28B24}
+.pet-site .services .section-heading>p{color:#426b83}
+.pet-site .services .eyebrow{color:#F28B24}
+.pet-site .nav-links{background:#14558C;color:#F2FBFD}
+.pet-site .mobile-menu{color:#F2FBFD}
+@media(min-width:1201px){
+ .pet-site .pet-header,.pet-site .pet-footer{max-width:none;padding-left:max(30px,calc((100% - 1140px)/2));padding-right:max(30px,calc((100% - 1140px)/2))}
+}
