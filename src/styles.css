@@ -679,3 +679,37 @@
 .pet-site .service-card h3,.pet-site .review-highlights h3,.pet-site .location-info h3{line-height:1.15}
 .pet-site .service-tag{border-radius:999px;font-weight:900}
 .pet-site .hero-note b,.pet-site .benefit b,.pet-site .vaccine-list b,.pet-site .review-highlights b{font-weight:900}
+
+
+/* Instagram links */
+.pet-site .instagram-cta,
+.pet-site .instagram-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  border:2px solid var(--pet-turquoise);
+  border-radius:999px;
+  color:var(--pet-white)!important;
+  font-weight:900;
+  text-decoration:none;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.pet-site .instagram-cta{padding:10px 15px}
+.pet-site .instagram-button{
+  padding:14px 20px;
+  background:var(--pet-blue);
+  color:var(--pet-white)!important;
+}
+.pet-site .instagram-cta:hover,
+.pet-site .instagram-button:hover{
+  background:var(--pet-turquoise);
+  color:var(--pet-blue)!important;
+  transform:translateY(-2px);
+}
+.pet-site .contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(max-width:800px){
+  .pet-site .instagram-cta{justify-content:center;width:100%;margin-top:8px}
+  .pet-site .contact-actions{align-items:stretch;flex-direction:column}
+  .pet-site .contact-actions>a{justify-content:center}
+}
