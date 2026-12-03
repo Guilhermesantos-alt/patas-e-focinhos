@@ -748,3 +748,81 @@
 .pet-site .contact-card .contact-details p{
   color:var(--pet-blue)!important;
 }
+
+
+/* Services redesign: clear categories and a calmer, consistent card rhythm */
+.pet-site .services{
+  padding-top:clamp(76px,8vw,108px);
+  padding-bottom:clamp(76px,8vw,108px);
+}
+.pet-site .services .section-heading{max-width:700px;margin:0 auto}
+.pet-site .services .section-heading h2{margin:14px 0 16px}
+.pet-site .service-groups{max-width:1080px;margin:54px auto 0;display:grid;gap:48px}
+.pet-site .service-group{min-width:0}
+.pet-site .service-group-heading{
+  display:flex;align-items:center;gap:16px;
+  max-width:720px;margin:0 0 20px;
+}
+.pet-site .service-group-number{
+  display:grid;place-items:center;flex:none;
+  width:46px;height:46px;border-radius:16px;
+  background:#56C8E9;color:#14558C;
+  font-family:'Lilita One',cursive;font-size:20px;
+}
+.pet-site .service-group-heading h3{
+  margin:0 0 4px;color:#14558C;font-size:25px;line-height:1.1;
+}
+.pet-site .service-group-heading p{
+  margin:0;color:#426b83;font-size:13px;line-height:1.55;
+}
+.pet-site .service-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;margin:0;
+}
+.pet-site .service-card{
+  display:grid;grid-template-columns:48px minmax(0,1fr);
+  align-items:start;gap:14px;
+  min-height:0;padding:21px 19px;
+  border:1px solid #D5EDF4;border-radius:20px;
+  background:#fff;box-shadow:0 5px 18px #14558C0A;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.pet-site .service-card:hover{
+  transform:translateY(-3px);border-color:#56C8E9;
+  box-shadow:0 12px 26px #14558C16;
+}
+.pet-site .service-icon{
+  width:46px;height:46px;border-radius:15px;
+  display:grid;place-items:center;background:#DDF5FB;color:#14558C;
+}
+.pet-site .service-card-copy{min-width:0}
+.pet-site .service-card h4{
+  margin:2px 0 6px;color:#14558C;
+  font-family:'Lilita One',cursive;font-size:19px;font-weight:400;line-height:1.15;
+}
+.pet-site .service-card p{
+  min-height:0;margin:0;color:#55788b;
+  font-size:12px;line-height:1.6;
+}
+.pet-site .service-card>a{
+  display:inline-flex;align-items:center;gap:7px;
+  margin-top:12px;color:#14558C;font-size:11px;font-weight:900;
+}
+.pet-site .service-card>a svg{color:#F56B04;transition:transform .2s ease}
+.pet-site .service-card>a:hover svg{transform:translateX(3px)}
+@media(max-width:900px){
+  .pet-site .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pet-site .service-groups{gap:38px}
+}
+@media(max-width:560px){
+  .pet-site .services{padding-top:68px;padding-bottom:68px}
+  .pet-site .service-groups{margin-top:36px;gap:32px}
+  .pet-site .service-group-heading{gap:12px;margin-bottom:15px}
+  .pet-site .service-group-number{width:40px;height:40px;border-radius:13px;font-size:18px}
+  .pet-site .service-group-heading h3{font-size:22px}
+  .pet-site .service-group-heading p{font-size:12px}
+  .pet-site .service-grid{grid-template-columns:1fr;gap:11px}
+  .pet-site .service-card{grid-template-columns:44px minmax(0,1fr);padding:17px 16px;gap:12px;border-radius:17px}
+  .pet-site .service-icon{width:42px;height:42px;border-radius:13px}
+  .pet-site .service-card h4{font-size:18px}
+}
