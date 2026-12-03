@@ -968,3 +968,187 @@
   .pet-site .service-card h4{font-size:16px}
   .pet-site .service-card p{font-size:11px}
 }
+
+
+/* Complete responsive pass — mobile experience across the whole site */
+@media(max-width:800px){
+  .pet-site{width:100%;max-width:100%;overflow-x:clip}
+  .pet-site img{max-width:100%}
+  .pet-site .announcement{
+    min-height:34px;height:auto;
+    padding:8px 14px;
+    gap:7px;
+    font-size:10px;
+    line-height:1.35;
+    text-align:center;
+  }
+  .pet-site .pet-header{
+    position:relative;
+    z-index:20;
+    width:100%;
+    height:70px;
+    padding:8px 18px;
+  }
+  .pet-site .brand-logo{width:auto;max-width:170px;height:52px;object-fit:contain}
+  .pet-site .mobile-menu{
+    display:grid;place-items:center;
+    width:44px;height:44px;
+    border:1px solid #56C8E9;border-radius:14px;
+    background:#14558C;color:#F2FBFD;
+  }
+  .pet-site .nav-links{
+    position:absolute;
+    top:100%;left:12px;right:12px;
+    z-index:30;
+    display:none;
+    max-height:calc(100dvh - 125px);
+    overflow-y:auto;
+    padding:18px;
+    border:1px solid #56C8E9;
+    border-radius:18px;
+    background:#14558C!important;
+    box-shadow:0 16px 38px #061d3450;
+    flex-direction:column;
+    align-items:stretch;
+    gap:4px;
+  }
+  .pet-site .nav-links.nav-open{display:flex}
+  .pet-site .nav-links>a{
+    min-height:44px;
+    display:flex;align-items:center;justify-content:center;
+    padding:10px 12px;
+    border-radius:12px;
+    font-size:14px;
+  }
+  .pet-site .nav-links .nav-cta{margin-top:8px}
+  .pet-site .hero{
+    width:100%;min-height:0;
+    grid-template-columns:minmax(0,1fr);
+    gap:28px;
+    padding:48px 22px 52px;
+  }
+  .pet-site .hero-copy{width:100%;max-width:100%}
+  .pet-site .hero h1{
+    margin:14px 0;
+    font-size:clamp(42px,11vw,56px);
+    line-height:1.02;
+  }
+  .pet-site .hero-copy>p{
+    max-width:38ch;
+    font-size:15px;
+    line-height:1.65;
+  }
+  .pet-site .hero-actions{
+    display:flex;flex-wrap:wrap;
+    align-items:center;gap:14px;
+    margin-top:22px;
+  }
+  .pet-site .hero-actions .button-primary{min-height:48px}
+  .pet-site .hero-note{margin-top:28px}
+  .pet-site .hero-visual{
+    width:calc(100% - 18px);
+    height:clamp(260px,78vw,370px);
+    margin:0 0 0 18px;
+  }
+  .pet-site .hero-visual>img{border-radius:38% 38% 18px 18px}
+  .pet-site .floating-card{
+    left:-18px;bottom:18px;
+    max-width:calc(100% - 12px);
+    padding:11px 13px;
+  }
+  .pet-site .hero-sticker{width:76px;height:76px;right:-12px;top:16px;font-size:12px}
+  .pet-site .hero-sticker b{font-size:17px}
+  .pet-site .deco-one{display:none}
+  .pet-site .trust-strip{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:18px 12px;
+    padding:24px 18px;
+  }
+  .pet-site .trust-strip>div{
+    width:auto;min-width:0;gap:9px;
+  }
+  .pet-site .trust-strip svg{width:21px;height:21px;flex:none}
+  .pet-site .trust-strip b{font-size:11px;line-height:1.3}
+  .pet-site .trust-strip small{font-size:10px;line-height:1.35}
+  .pet-site .section-pad{padding:64px 20px}
+  .pet-site .section-heading h2,
+  .pet-site .about h2,
+  .pet-site .reviews-heading h2,
+  .pet-site .location-heading h2{
+    font-size:clamp(34px,8.5vw,43px);
+    line-height:1.05;
+  }
+  .pet-site .about{
+    grid-template-columns:minmax(0,1fr);
+    gap:30px;
+  }
+  .pet-site .about-photo{width:100%;height:clamp(240px,68vw,330px)}
+  .pet-site .about-photo>img{border-radius:16px 76px 16px 16px}
+  .pet-site .photo-caption{left:12px;bottom:12px;padding:10px 12px;font-size:10px}
+  .pet-site .about-copy{width:100%;min-width:0}
+  .pet-site .benefit-list{gap:15px;margin:22px 0 25px}
+  .pet-site .quote-band{padding:28px 16px;gap:10px}
+  .pet-site .quote-band p{font-size:clamp(17px,4.5vw,21px);line-height:1.35}
+  .pet-site .quote-band>span{font-size:28px;flex:none}
+  .pet-site .vaccines{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:24px;
+  }
+  .pet-site .vaccine-intro h2{font-size:clamp(30px,8vw,40px);line-height:1.08}
+  .pet-site .vaccine-intro>p{font-size:14px;line-height:1.65}
+  .pet-site .vaccine-panel{width:100%;min-width:0;padding:22px 18px;border-radius:20px}
+  .pet-site .vaccine-list{gap:14px}
+  .pet-site .travel-alert{padding:14px}
+  .pet-site .vaccine-panel .button-primary{justify-content:center;width:100%;min-height:48px}
+  .pet-site .reviews-heading{margin-bottom:24px}
+  .pet-site .google-rating-card{grid-template-columns:minmax(0,1fr);width:100%}
+  .pet-site .google-rating-score{padding:22px 16px}
+  .pet-site .google-rating-score strong{font-size:48px}
+  .pet-site .review-highlights{padding:22px 18px;gap:15px}
+  .pet-site .review-highlights h3{font-size:21px}
+  .pet-site .review-highlights .button-primary{
+    width:100%;justify-content:center;text-align:center;
+    min-height:48px;padding:12px 14px;
+  }
+  .pet-site .reviews-disclaimer{font-size:11px;text-align:left}
+  .pet-site .location-heading{margin-bottom:24px}
+  .pet-site .location-card{grid-template-columns:minmax(0,1fr);width:100%;border-radius:20px}
+  .pet-site .location-info{padding:24px 20px}
+  .pet-site .location-info .button-primary{width:100%;justify-content:center;text-align:center}
+  .pet-site .location-map,.pet-site .location-map iframe{width:100%;min-height:280px;height:280px}
+  .pet-site .contact{padding-top:58px;padding-bottom:58px}
+  .pet-site .contact-card{grid-template-columns:minmax(0,1fr);width:100%;border-radius:20px}
+  .pet-site .contact-copy{padding:28px 20px 22px}
+  .pet-site .contact h2{font-size:clamp(30px,8vw,38px);line-height:1.08}
+  .pet-site .contact-art{height:230px;min-height:0}
+  .pet-site .contact-art img{clip-path:none;border-radius:0;object-position:center 38%}
+  .pet-site .contact-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+  .pet-site .contact-actions>a{width:100%;min-height:48px;justify-content:center;text-align:center}
+  .pet-site .pet-footer{
+    display:flex;flex-wrap:wrap;justify-content:center;
+    gap:12px;padding:24px 18px 28px;text-align:center;
+  }
+  .pet-site .pet-footer .brand-logo{max-width:160px}
+  .pet-site .pet-footer>p,.pet-site .copyright{width:100%;margin:0}
+}
+@media(max-width:420px){
+  .pet-site .announcement{font-size:9px;padding:7px 10px}
+  .pet-site .hero{padding:40px 18px 44px}
+  .pet-site .hero-actions{align-items:stretch;flex-direction:column}
+  .pet-site .hero-actions .button-primary{justify-content:center;width:100%}
+  .pet-site .hero-actions .text-link{align-self:flex-start}
+  .pet-site .trust-strip{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px}
+  .pet-site .section-pad{padding:54px 16px}
+  .pet-site .about-photo{height:250px}
+  .pet-site .contact-copy{padding:25px 17px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .pet-site *, .pet-site *::before, .pet-site *::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
